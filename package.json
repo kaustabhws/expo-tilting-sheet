@@ -1,0 +1,62 @@
+{
+  "name": "expo-tilting-sheet",
+  "version": "1.0.0",
+  "description": "Depth-scaling and 3D tilting bottom sheet kit for Expo & React Native with UI-thread drag sync, rounded corners, configurable delay, haptics, and nested sheet stacking.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test src/__tests__/math.test.ts",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "bottom-sheet",
+    "modal",
+    "drawer",
+    "tilt",
+    "perspective",
+    "reanimated",
+    "gesture-handler",
+    "sheet"
+  ],
+  "author": "TiltingSheet Contributors",
+  "license": "MIT",
+  "homepage": "https://github.com/kaustabhws/expo-tilting-sheet#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaustabhws/expo-tilting-sheet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaustabhws/expo-tilting-sheet/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0",
+    "react-native-gesture-handler": ">=2.16.0",
+    "react-native-reanimated": ">=3.10.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
